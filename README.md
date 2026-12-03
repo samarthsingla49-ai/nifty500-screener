@@ -16,7 +16,7 @@ A full-stack quantitative screener combining 0–100 sector-aware fundamental he
 
 > **30-Second Product Walkthrough** (`1080p`, rendered with Remotion in [`demo-video/out/nifty500-demo.mp4`](demo-video/out/nifty500-demo.mp4))
 
-<!-- PASTE_GITHUB_VIDEO_URL_HERE -->
+ https://github.com/user-attachments/assets/11107638-5e56-4865-b64b-5dd982d0b956
 
 | Live Signals ("When to Buy") | 4-Pillar Fundamental Drawer ("What to Buy") |
 | :---: | :---: |
